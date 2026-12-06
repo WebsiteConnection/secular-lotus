@@ -5,37 +5,37 @@ const resources = [
     title: "\"An Ultimate from Immanence\"",
     description: "Read the latest version of the journal article.",
     icon: BookOpen,
-    url: "https://drive.google.com/file/d/1M2Kc9GLZWDJmpXlAOyyQ9h-qNlEe-tnY/view?usp=drive_link"
+    url: "https://google.com"
   },
   {
     title: "Audio Narration",
     description: "Listen to a reading of \"An Ultimate from Immanence.\"",
     icon: Headphones,
-    url: "https://www.paper2audio.com/paper/An-Ultimate-from-Immanence-Lotus-Buddhism-Redefined-for-a-Secular-Worldview-Full-Text-1aa345ba-136a-4ce6-981d-8ea0d9db949c"
+    url: "https://paper2audio.com"
   },
   {
     title: "Secular Prayers",
     description: <>Consider traditional liturgical practices adapted for a secular worldview.</>,
     icon: Heart,
-    url: "https://drive.google.com/file/d/1ixOBFVsgtR3TXvIBuMtoQQvQu1PrPR76/view?usp=drive_link"
+    url: "https://google.com"
   },
   {
     title: "A New Form of Secular Buddhism",
     description: "Explains how these teachings differ from others in the movement.",
     icon: BookOpen,
-    url: "https://drive.google.com/file/d/1cb2xofZI_IoETYXoPyzAZAUNh1V1JQC7/view?usp=drive_link"
+    url: "https://google.com"
   },
   {
     title: "Grawemeyer Nomination",
     description: "Recommended for the 2027 Grawemeyer Award in Religion.",
     icon: Award,
-    url: "https://drive.google.com/file/d/13UiGjXitxICfhJoHzKUo-LTWgTzaQOEn/view?usp=drive_link"
+    url: "https://google.com"
   },
   {
     title: "The Secular Buddhist Movement",
     description: "Explore the current state of Secular Buddhism as a whole.",
     icon: Globe,
-    url: "https://secular-buddhism.vercel.app/"
+    url: "https://vercel.app"
   }
 ];
 
@@ -48,7 +48,7 @@ const ResourcesSection = () => {
         </h2>
         <br />
 
-        {/* Featured Embedded Zenodo Video Card */}
+        {/* Featured Introductory Video at the Top */}
         <div className="mb-6 p-6 rounded-lg bg-card border border-border shadow-sm">
           <div className="flex items-start gap-4 mb-4">
             <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
@@ -61,7 +61,7 @@ const ResourcesSection = () => {
               <p className="font-body text-sm text-neutral-900 leading-relaxed">
                 Watch an eight-minute slide presentation (
                 <a
-                  href="https://doi.org/10.5281/zenodo.24889361"
+                  href="https://doi.org"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-primary underline hover:opacity-80"
@@ -85,7 +85,7 @@ const ResourcesSection = () => {
             />
             Your browser cannot play this video directly.{" "}
             <a
-              href="https://doi.org/10.5281/zenodo.24889361"
+              href="https://doi.org"
               target="_blank"
               rel="noopener noreferrer"
               className="underline"
@@ -96,7 +96,7 @@ const ResourcesSection = () => {
           </video>
         </div>
 
-        {/* Remaining Resource Cards */}
+        {/* Related Resource Cards Below */}
         <div className="grid gap-6 md:grid-cols-2">
           {resources.map((resource, index) => {
             const isLastOdd = index === resources.length - 1 && resources.length % 2 !== 0;
