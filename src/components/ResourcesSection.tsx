@@ -1,12 +1,6 @@
-import { FileText, Play, BookOpen, Heart, Globe, Award, Headphones } from "lucide-react";
+import { Play, BookOpen, Heart, Globe, Award, Headphones } from "lucide-react";
 
 const resources = [
-  {
-    title: "Introductory Video",
-    description: "Watch an eight-minute slide presentation.",
-    icon: Play,
-    url: "https://doi.org/10.5281/zenodo.24889361"
-  },
   {
     title: "\"An Ultimate from Immanence\"",
     description: "Read the latest version of the journal article.",
@@ -52,7 +46,57 @@ const ResourcesSection = () => {
         <h2 className="font-heading text-3xl md:text-4xl font-light text-neutral-900 text-center mb-4">
           Evaluate the Teachings
         </h2>
-        <br></br>   
+        <br />
+
+        {/* Featured Embedded Zenodo Video Card */}
+        <div className="mb-6 p-6 rounded-lg bg-card border border-border shadow-sm">
+          <div className="flex items-start gap-4 mb-4">
+            <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center">
+              <Play className="w-6 h-6 text-primary" />
+            </div>
+            <div>
+              <h3 className="font-heading text-lg font-medium text-neutral-900 mb-1">
+                Introductory Video
+              </h3>
+              <p className="font-body text-sm text-neutral-900 leading-relaxed">
+                Watch an eight-minute slide presentation (
+                <a
+                  href="https://doi.org/10.5281/zenodo.24889361"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-primary underline hover:opacity-80"
+                >
+                  View on Zenodo
+                </a>
+                ).
+              </p>
+            </div>
+          </div>
+
+          <video
+            controls
+            playsInline
+            preload="metadata"
+            className="w-full rounded-md border border-border bg-black"
+          >
+            <source
+              src="https://zenodo.org"
+              type="video/mp4"
+            />
+            Your browser cannot play this video directly.{" "}
+            <a
+              href="https://doi.org/10.5281/zenodo.24889361"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline"
+            >
+              Watch or download on Zenodo
+            </a>
+            .
+          </video>
+        </div>
+
+        {/* Remaining Resource Cards */}
         <div className="grid gap-6 md:grid-cols-2">
           {resources.map((resource, index) => {
             const isLastOdd = index === resources.length - 1 && resources.length % 2 !== 0;
