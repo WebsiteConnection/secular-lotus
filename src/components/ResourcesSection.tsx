@@ -5,7 +5,7 @@ const resources = [
     title: "Introductory Video",
     description: "Watch an eight-minute slide presentation.",
     icon: Play,
-    url: "https://zenodo.org"
+    url: ""https://zenodo.org" + "/records/24889362""
   },
   {
     title: "\"An Ultimate from Immanence\"",
