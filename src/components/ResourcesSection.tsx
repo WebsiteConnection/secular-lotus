@@ -45,29 +45,25 @@ const resources = [
     url: "https://secular-buddhism.vercel.app/"
   }
 ];
-
 const ResourcesSection = () => {
+  const [showVideo, setShowVideo] = useState(false);
+
   return (
     <section className="py-20 px-6 bg-background/50">
       <div className="max-w-4xl mx-auto">
         <h2 className="font-heading text-3xl md:text-4xl font-light text-neutral-900 text-center mb-4">
           Evaluate the Teachings
         </h2>
-        <br></br> 
+        <br />
         <div className="grid gap-6 md:grid-cols-2">
           {resources.map((resource, index) => {
             const isLastOdd = index === resources.length - 1 && resources.length % 2 !== 0;
+            const cardClasses = `group flex items-start gap-4 p-6 rounded-lg bg-card border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300 text-left ${
+              isLastOdd ? "md:col-span-2 md:max-w-md md:mx-auto w-full" : ""
+            }`;
 
-            return (
-              <a
-                key={resource.title}
-                href={resource.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={`group flex items-start gap-4 p-6 rounded-lg bg-card border border-border hover:border-primary/30 hover:shadow-lg transition-all duration-300 ${
-                  isLastOdd ? "md:col-span-2 md:max-w-md md:mx-auto w-full" : ""
-                }`}
-              >
+            const cardContent = (
+              <>
                 <div className="flex-shrink-0 w-12 h-12 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary/10 transition-colors">
                   <resource.icon className="w-6 h-6 text-primary" />
                 </div>
@@ -79,13 +75,71 @@ const ResourcesSection = () => {
                     {resource.description}
                   </p>
                 </div>
+              </>
+            );
+
+            if (resource.url === "#video") {
+              return (
+                <button
+                  key={resource.title}
+                  type="button"
+                  onClick={() => setShowVideo(true)}
+                  className={`${cardClasses} cursor-pointer`}
+                >
+                  {cardContent}
+                </button>
+              );
+            }
+
+            return (
+              <a
+                key={resource.title}
+                href={resource.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={cardClasses}
+              >
+                {cardContent}
               </a>
             );
           })}
         </div>
       </div>
+
+      {/* Pop-up Video Player Modal */}
+      {showVideo && (
+        <div
+          onClick={() => setShowVideo(false)}
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative w-full max-w-4xl rounded-lg bg-black shadow-2xl overflow-hidden"
+          >
+            <button
+              type="button"
+              onClick={() => setShowVideo(false)}
+              aria-label="Close video"
+              className="absolute top-3 right-3 z-10 rounded-full bg-black/60 p-2 text-white hover:bg-black transition-colors"
+            >
+              <X className="w-5 h-5" />
+            </button>
+            <video
+              controls
+              autoPlay
+              playsInline
+              className="w-full h-auto max-h-[85vh]"
+            >
+              <source src="/intro-en.mp4" type="video/mp4" />
+              Your browser cannot play this video directly.
+            </video>
+          </div>
+        </div>
+      )}
     </section>
   );
 };
 
 export default ResourcesSection;
+
+
