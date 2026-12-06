@@ -1,47 +1,47 @@
-import { Play, BookOpen, Heart, Globe, Award, Headphones } from "lucide-react";
+import { FileText, Play, BookOpen, Heart, Globe, Award, Headphones } from "lucide-react";
 
 const resources = [
   {
     title: "Introductory Video",
     description: "Watch an eight-minute slide presentation.",
     icon: Play,
-    url: ""https://doi.org/10.5281/zenodo.24889362""
+    url: "https://drive.google.com/file/d/18NtS37Qcz4Xy9fScUj4Qsv80Kzjr_Wgz/view?usp=drive_link"
   },
   {
     title: "\"An Ultimate from Immanence\"",
     description: "Read the latest version of the journal article.",
     icon: BookOpen,
-    url: "https://google.com"
+    url: "https://drive.google.com/file/d/1M2Kc9GLZWDJmpXlAOyyQ9h-qNlEe-tnY/view?usp=drive_link"
   },
   {
     title: "Audio Narration",
     description: "Listen to a reading of \"An Ultimate from Immanence.\"",
     icon: Headphones,
-    url: "https://paper2audio.com"
+    url: "https://www.paper2audio.com/paper/An-Ultimate-from-Immanence-Lotus-Buddhism-Redefined-for-a-Secular-Worldview-Full-Text-1aa345ba-136a-4ce6-981d-8ea0d9db949c"
   },
   {
     title: "Secular Prayers",
     description: <>Consider traditional liturgical practices adapted for a secular worldview.</>,
     icon: Heart,
-    url: "https://google.com"
+    url: "https://drive.google.com/file/d/1ixOBFVsgtR3TXvIBuMtoQQvQu1PrPR76/view?usp=drive_link"
   },
   {
     title: "A New Form of Secular Buddhism",
     description: "Explains how these teachings differ from others in the movement.",
     icon: BookOpen,
-    url: "https://google.com"
+    url: "https://drive.google.com/file/d/1cb2xofZI_IoETYXoPyzAZAUNh1V1JQC7/view?usp=drive_link"
   },
   {
     title: "Grawemeyer Nomination",
     description: "Recommended for the 2027 Grawemeyer Award in Religion.",
     icon: Award,
-    url: "https://google.com"
+    url: "https://drive.google.com/file/d/13UiGjXitxICfhJoHzKUo-LTWgTzaQOEn/view?usp=drive_link"
   },
   {
     title: "The Secular Buddhist Movement",
     description: "Explore the current state of Secular Buddhism as a whole.",
     icon: Globe,
-    url: "https://vercel.app"
+    url: "https://secular-buddhism.vercel.app/"
   }
 ];
 
@@ -52,7 +52,7 @@ const ResourcesSection = () => {
         <h2 className="font-heading text-3xl md:text-4xl font-light text-neutral-900 text-center mb-4">
           Evaluate the Teachings
         </h2>
-        <br />
+        <br></br>   
         <div className="grid gap-6 md:grid-cols-2">
           {resources.map((resource, index) => {
             const isLastOdd = index === resources.length - 1 && resources.length % 2 !== 0;
