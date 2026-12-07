@@ -12,7 +12,7 @@ const resources = [
     title: "\"An Ultimate from Immanence\"",
     description: "Read the latest version of the journal article.",
     icon: BookOpen,
-    url: "https://drive.google.com/file/d/1M2Kc9GLZWDJmpXlAOyyQ9h-qNlEe-tnY/view?usp=drive_link"
+    url: "/main-article-en.pdf"
   },
   {
     title: "Audio Narration",
@@ -24,19 +24,19 @@ const resources = [
     title: "Secular Prayers",
     description: <>Consider traditional liturgical practices adapted for a secular worldview.</>,
     icon: Heart,
-    url: "https://drive.google.com/file/d/1ixOBFVsgtR3TXvIBuMtoQQvQu1PrPR76/view?usp=drive_link"
+    url: "/prayers-en.pdf"
   },
   {
     title: "A New Form of Secular Buddhism",
     description: "Explains how these teachings differ from others in the movement.",
     icon: BookOpen,
-    url: "https://drive.google.com/file/d/1cb2xofZI_IoETYXoPyzAZAUNh1V1JQC7/view?usp=drive_link"
+    url: "/sbn-article-en.pdf"
   },
   {
     title: "Grawemeyer Nomination",
     description: "Recommended for the 2027 Grawemeyer Award in Religion.",
     icon: Award,
-    url: "https://drive.google.com/file/d/13UiGjXitxICfhJoHzKUo-LTWgTzaQOEn/view?usp=drive_link"
+    url: "/nomination-en.pdf"
   },
   {
     title: "The Secular Buddhist Movement",
