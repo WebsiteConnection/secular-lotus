@@ -39,8 +39,8 @@ const resources = [
     url: "/nomination-en.pdf"
   },
   {
-    title: "The Secular Buddhist Movement",
-    description: "Explore the current state of Secular Buddhism as a whole.",
+    title: "The Secular Buddhism Hub",
+    description: "Links to other schools of Secular Buddhism.",
     icon: Globe,
     url: "https://secular-buddhism.vercel.app/"
   }
