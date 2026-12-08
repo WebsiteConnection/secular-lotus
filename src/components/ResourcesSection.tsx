@@ -34,13 +34,13 @@ const resources = [
   },
   {
     title: "Grawemeyer Nomination",
-    description: "Recommended for the 2027 Grawemeyer Award in Religion.",
+    description: "Recommended for the Grawemeyer Award in Religion.",
     icon: Award,
     url: "/nomination-en.pdf"
   },
   {
     title: "The Secular Buddhism Hub",
-    description: "Links to all schools of the secular Buddhist movement.",
+    description: "Links to websites related to the secular Buddhist movement.",
     icon: Globe,
     url: "https://secular-buddhism.vercel.app/"
   }
