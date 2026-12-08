@@ -89,7 +89,3 @@ const ResourcesSection = () => {
 
 export default ResourcesSection;
 
-
-export default ResourcesSection;
-
-
