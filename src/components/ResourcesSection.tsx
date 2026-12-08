@@ -40,7 +40,7 @@ const resources = [
   },
   {
     title: "The Secular Buddhism Hub",
-    description: "Links to websites related to the secular Buddhist movement.",
+    description: "Links to websites associated with the secular Buddhist movement.",
     icon: Globe,
     url: "https://secular-buddhism.vercel.app/"
   }
