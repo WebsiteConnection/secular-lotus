@@ -18,7 +18,7 @@ const resources = [
     title: "Audio Narration",
     description: "Listen to a reading of \"An Ultimate from Immanence.\"",
     icon: Headphones,
-    url: "https://www.paper2audio.com/paper/An-Ultimate-from-Immanence-Lotus-Buddhism-Redefined-for-a-Secular-Worldview-Full-Text-415bcef3-34f1-4aeb-adb3-11147f30e68f"
+    url: "https://www.paper2audio.com/paper/An-Ultimate-from-Immanence-Lotus-Buddhism-Redefined-for-a-Secular-Worldview-Full-Text-bab9d8c6-fb7c-4de5-9fe4-d6d813cb8b1b"
   },
   {
     title: "Secular Prayers",
